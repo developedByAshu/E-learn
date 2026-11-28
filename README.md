@@ -1,4 +1,7 @@
 # E-learn
-https://elearn-web-project.herokuapp.com/
+
+An online learning website.
+
+**Built with:** Node.js, Express, EJS
 
 _Last worked on in August 2020._
